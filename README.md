@@ -33,7 +33,7 @@ In a second terminal, from the repository root:
 
 ```bash
 cd frontend
-npm ci
+npm install
 npm run dev
 ```
 
